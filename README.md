@@ -1,2 +1,3 @@
-# business-performance-intelligence
-AI-powered Study-Work Balance Assistant for students to manage internships, projects, studies, weekly schedules, reminders, and productivity tracking.
+# business-performance-intelligece
+Data Analytics internship project at MEGSYRA Solutions: lead and KPI analysis, interactive dashboard and reports using simulated data, built with AI assistance.
+
